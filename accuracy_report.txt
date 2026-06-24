@@ -1,0 +1,6 @@
+DAY 3 MODEL COMPARISON REPORT
+
+Logistic Regression Accuracy : 0.7575
+Random Forest Accuracy : 0.7433
+
+Best Model : Logistic Regression
